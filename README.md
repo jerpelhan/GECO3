@@ -1,0 +1,47 @@
+# GeCo3 - Open-Vocabulary Object Counting
+
+👉 **[TRY THE DEMO ON HUGGING FACE](https://huggingface.co/spaces/jerpelhan/GECO3)**
+
+GeCo3 is the open-vocabulary successor to [GeCo2](https://github.com/jerpelhan/GECO2). You can count objects by specifying a text prompt, drawing a bounding box around one or more exemplars, or combining the two.
+
+[![GeCo3 demo](media/GeCo3.webp)](media/full-demo.mp4 "Play the full demo")
+
+## What changed in GeCo3?
+
+GeCo3 constructs a dense query map by combining the encoder output with two higher-resolution feature maps from [SAM 3](https://github.com/facebookresearch/sam3). Each query attends to the prompt embeddings and predicts an objectness score and a bounding box.
+
+GeCo3 predicts objectness at a lower resolution than [GeCo2](https://arxiv.org/abs/2511.08048). GeCo2 keeps only local maxima on the objectness map. GeCo3 allows all neighboring queries on the 144 × 144 grid to compete. Non-maximum suppression is applied only to the predicted boxes, so adjacent queries can detect distinct objects.
+
+## Demo Installation
+
+The weights are available on request for non-commercial research. Email [jer.pelhan@fri.uni-lj.si](mailto:jer.pelhan@fri.uni-lj.si) and include your **full legal name** and the **name of your institution or company**.
+
+Place `geco3.pt` in the repository root. 
+
+For GPU inference install the following packages.
+
+```bash
+python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+python -m pip install -r requirements.txt
+```
+
+
+
+## Inference
+
+To count traffic signs in the example image, run
+
+```bash
+python demo.py examples/street-signs.jpg --text "traffic sign" --masks
+```
+
+
+The script prints the count and saves the detections to `result.png`. 
+
+## License
+
+GeCo3 is available for [non-commercial research and education only](LICENSE). SAM 3 and its derivatives are subject to the [SAM License](SAM_LICENSE.txt). See [third-party notices](THIRD_PARTY.md) and [image credits](examples/SOURCES.md).
+
+## Citation
+
+If you use GeCo3 in your research, please cite [GeCo2](https://arxiv.org/abs/2511.08048) and [SAM 3](https://arxiv.org/abs/2511.16719).

@@ -1,0 +1,8 @@
+torch==2.6.0
+torchvision==0.21.0
+numpy>=1.26,<3
+Pillow>=11.3,<13
+timm==1.0.28
+ftfy>=6.2,<7
+regex
+iopath==0.1.10

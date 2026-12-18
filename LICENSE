@@ -1,0 +1,35 @@
+GeCo3 Research-Only, Non-Commercial License
+Copyright (c) 2026 jerpelhan. All rights reserved.
+
+1. Scope
+These terms apply only to original GeCo3 contributions and model parameters
+to the extent that the copyright holder controls the relevant rights. They do
+not replace or limit rights granted directly by third-party licensors.
+SAM 3 materials and derivative SAM materials remain subject to the included
+SAM License (SAM_LICENSE.txt). Dataset images retain their source terms.
+
+2. Research permission
+Permission is granted to use, reproduce, and modify the covered GeCo3
+contributions solely for non-commercial scientific research and education.
+
+3. Commercial use prohibited
+No permission is granted to use the covered contributions in commercial
+products, paid services, commercial deployment, or research performed for
+commercial exploitation. Such uses require prior written permission from
+the GeCo3 copyright holder and any applicable third-party permissions.
+
+4. Redistribution and attribution
+Redistribution of covered contributions is permitted only for the purposes
+above, with these terms, copyright notices, and required third-party licenses
+included. Acknowledge GeCo3 as an extension of GeCo2 based on SAM 3, and cite
+GeCo2 and SAM 3 in publications. Do not remove upstream notices.
+
+5. Third-party rights and prior releases
+No ownership of SAM 3 or third-party materials is claimed. These terms do not
+revoke rights already granted under licenses accompanying earlier releases.
+The SAM License must accompany any redistribution of SAM materials.
+
+6. Disclaimer
+THE COVERED CONTRIBUTIONS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE
+FOR CLAIMS OR DAMAGES ARISING FROM THEIR USE.
