@@ -1,4 +1,11 @@
-# GeCo3 - Open-Vocabulary Object Counting
+<h1 align="center">
+  <a href="https://huggingface.co/spaces/jerpelhan/GECO3">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="media/geco3-banner-dark.jpg">
+      <img src="media/geco3-banner.jpg" width="100%" alt="GeCo3 - Open-Vocabulary Object Counting">
+    </picture>
+  </a>
+</h1>
 
 👉 **[TRY THE DEMO ON HUGGING FACE](https://huggingface.co/spaces/jerpelhan/GECO3)**
 
