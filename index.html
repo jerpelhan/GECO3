@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeCo3 — Open-Vocabulary Object Counting</title>
+  <meta name="description" content="Count and segment objects with text or a visual exemplar. Explore matched predictions from GeCo3, Count Anything and SAM 3.">
+  <meta property="og:title" content="GeCo3 — Open-Vocabulary Object Counting">
+  <meta property="og:description" content="Compare GeCo3, Count Anything and SAM 3 on the same images and prompts.">
+  <meta property="og:image" content="https://jerpelhan.github.io/GECO3/social.jpg">
+  <meta property="og:image:alt" content="GeCo3 counts beach umbrellas, wheat heads and markers.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="gecko.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="predictions.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header id="top">
+    <h1><span class="brand"><img width="103" height="88" src="gecko.svg" alt="">GeCo<span>3</span></span><span class="title">Open-Vocabulary Object Counting</span></h1>
+    <nav aria-label="Project resources">
+      <a href="https://huggingface.co/spaces/jerpelhan/GECO3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM3 9h18M7 6.5h.2M10 6.5h.2M7 15l3-3 3 3 2-2 3 3"/></svg>Live demo</a>
+      <a href="https://github.com/jerpelhan/GECO3"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.55v-2.17c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.29-1.69-1.29-1.69-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.71 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.2c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+      <a id="film" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 7.8 16.4 12 10 16.2Z" fill="currentColor" stroke="none"/></svg>Video</a>
+      <a href="#outlines"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></svg>Compare</a>
+    </nav>
+  </header>
+  <main>
+    <section class="teaser" aria-label="GeCo3 predictions">
+      <div id="hero"></div>
+      <p>GeCo3 counts and segments objects from a text prompt, a visual exemplar or both.</p>
+    </section>
+    <noscript>Enable JavaScript to compare predictions, or <a href="highlights.mp4">watch the video</a>.</noscript>
+
+    <section id="video" aria-label="GeCo3 video">
+      <div class="movie">
+        <video controls muted playsinline preload="none" width="1920" height="1080" poster="poster.jpg" src="highlights.mp4" aria-label="GeCo3 counts objects from text prompts and visual exemplars">
+          <a href="highlights.mp4">Watch the GeCo3 video</a>
+        </video>
+        <button class="play" hidden aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.5a1 1 0 0 1 1.5-.86l13 7.5a1 1 0 0 1 0 1.72l-13 7.5a1 1 0 0 1-1.5-.86Z"/></svg></button>
+      </div>
+    </section>
+
+    <section id="outlines" class="comparison">
+      <h2>Boxes and instance masks</h2>
+      <p>GeCo3 predicts a bounding box and an instance mask for each object. Count Anything predicts only a point per object. SAM 3 also predicts boxes and masks, but it can return at most 200 detections per prompt in a single pass.</p>
+      <div class="explorer"></div>
+    </section>
+    <section id="density" class="comparison">
+      <h2>Counting in dense scenes</h2>
+      <p>GeCo3 places a query at each location on a 144&nbsp;×&nbsp;144 grid. This lets it detect hundreds of objects in a single pass.</p>
+      <div class="explorer"></div>
+    </section>
+    <section id="examples" class="comparison">
+      <h2>Counting with an exemplar</h2>
+      <p>A single box marks the object to count. GeCo3 and SAM 3 receive the same box and no text.</p>
+      <div class="explorer"></div>
+    </section>
+
+    <section class="narrow about">
+      <h2>About GeCo3</h2>
+      <p>GeCo3 builds on <a href="https://github.com/jerpelhan/GECO2">GeCo2</a>. It combines features from three resolutions of a SAM 3 backbone into one dense query map. Neighboring queries can compete for detections because suppression happens on the predicted boxes, after scoring.</p>
+    </section>
+  </main>
+  <footer><a href="#top"><img src="gecko.svg" width="38" height="32" alt="">GeCo3</a><a href="https://github.com/jerpelhan/GECO3">GitHub</a><a href="https://huggingface.co/spaces/jerpelhan/GECO3">Live demo</a><a href="mailto:jer.pelhan@fri.uni-lj.si">Contact</a></footer>
+  <dialog id="viewer" aria-label="Inspect predictions">
+    <div class="dialogbar"><div class="switch"></div><button class="close" aria-label="Close viewer">×</button></div>
+    <div class="large"></div>
+    <div class="dialogtools"><span id="what"></span><label><input id="toggle-masks" type="checkbox" checked> Masks</label><div class="switch"><button id="less" aria-label="Zoom out">−</button><button id="reset" title="Reset zoom">100%</button><button id="more" aria-label="Zoom in">+</button></div></div>
+  </dialog>
+</body></html>

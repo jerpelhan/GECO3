@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 156" fill="#ef601f">
+  <title>GeCo3 gecko</title>
+  <defs>
+    <g id="foot">
+      <path d="M-5 4Q-9-1-5-5L0-6Q6-6 7 0L4 6Z"/>
+      <g fill="none" stroke="#ef601f" stroke-linecap="round" stroke-width="3.7">
+        <path d="M0 0Q-5-6-13-5M-2 0L-8-13M0 0L1-16M3-2L10-12M3 0L15-4"/>
+      </g>
+      <circle cx="-13.3" cy="-5" r="3.2"/><circle cx="-8" cy="-13" r="3.4"/>
+      <circle cx="1" cy="-16" r="3.4"/><circle cx="10" cy="-12" r="3.4"/><circle cx="15" cy="-4" r="3.2"/>
+    </g>
+  </defs>
+  <g stroke="#ef601f" stroke-linecap="round" fill="none">
+    <path d="M98 54Q82 35 71 42Q62 47 54 36" stroke-width="11"/>
+    <path d="M115 60Q131 83 145 71Q152 65 159 73" stroke-width="10"/>
+    <path d="M81 86Q65 78 52 69Q48 62 37 74" stroke-width="12"/>
+    <path d="M94 93Q118 95 122 107Q123 117 138 118" stroke-width="12"/>
+  </g>
+  <use href="#foot" transform="translate(52 31) rotate(-35) scale(.93)"/>
+  <use href="#foot" transform="translate(163 77) rotate(112) scale(.88)"/>
+  <use href="#foot" transform="translate(32 75) rotate(-110) scale(.88)"/>
+  <use href="#foot" transform="translate(145 119) rotate(103) scale(.95)"/>
+  <path d="M110 36C98 45 84 47 77 63C66 86 82 100 74 119C63 145 24 145 17 123C12 106 26 96 37 102C47 108 41 118 36 118C45 122 53 106 41 98C25 87 4 100 7 123C12 157 68 166 89 131C102 109 96 89 113 74Q123 65 126 53Z"/>
+  <path d="M110 39C102 21 117 10 134 8C149 6 169 10 171 18C175 29 159 45 146 52C135 58 124 54 116 52L103 58Z"/>
+  <g fill="#ffc16b">
+    <path d="M113 36Q108 20 130 13Q117 25 118 33Z"/>
+    <path d="M100 48C82 55 74 70 80 87Q81 64 100 48"/>
+    <ellipse cx="92" cy="68" rx="5.5" ry="7" transform="rotate(32 92 68)"/>
+    <circle cx="101" cy="58" r="3"/><circle cx="87" cy="81" r="3.6"/>
+    <path d="M79 106L95 110L94 116L78 111ZM75 122L88 128L84 133L71 127ZM65 133L73 143L67 146L60 136ZM48 139L49 151L43 151L43 140ZM29 137L25 145L21 143L25 135Z"/>
+  </g>
+  <g fill="#202327">
+    <ellipse cx="125" cy="22" rx="7.5" ry="6.4" transform="rotate(-27 125 22)"/>
+    <ellipse cx="145" cy="40" rx="8.1" ry="6.6" transform="rotate(-32 145 40)"/>
+    <circle cx="160" cy="17" r="1.7"/><circle cx="163" cy="22" r="1.7"/>
+    <circle cx="117" cy="40" r="3.8"/><circle cx="125" cy="45" r="2.4"/>
+    <circle cx="108" cy="50" r="2.5"/><circle cx="111" cy="60" r="4.3"/>
+    <circle cx="101" cy="71" r="3.4"/><circle cx="94" cy="81" r="2.2"/>
+    <circle cx="87" cy="93" r="4.5"/><circle cx="85" cy="102" r="2.1"/>
+    <circle cx="70" cy="41" r="2.7"/><circle cx="135" cy="74" r="2.5"/>
+    <circle cx="58" cy="74" r="2.4"/><circle cx="114" cy="99" r="2.8"/>
+  </g>
+  <g fill="#fff"><circle cx="127" cy="19.8" r="2.3"/><circle cx="147" cy="37.5" r="2.5"/></g>
+</svg>

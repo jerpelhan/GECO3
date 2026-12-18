@@ -1,0 +1,23 @@
+Third-party image notices
+
+GMOT-40, H. Bai, W. Cheng, P. Chu, K. Zhang and H. Ling, CVPR 2021
+https://spritea.github.io/GMOT40/
+
+The herd approaches, by ben.hollis
+https://www.flickr.com/photos/dalangalma/8197453784/
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+George Jackman, State Library of Queensland
+https://www.flickr.com/photos/statelibraryqueensland/4603303064/
+No known copyright restrictions.
+
+Aquarium, Roboflow
+https://public.roboflow.ai/object-detection/aquarium
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+BBBC004v1, Pekka Ruusuvuori, Broad Bioimage Benchmark Collection
+https://bbbc.broadinstitute.org/BBBC004
+CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+The images are resized or cropped for display and shown with prediction
+overlays. Adaptations of the BBBC004v1 image retain its CC BY-NC-SA 3.0 terms.
