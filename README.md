@@ -4,7 +4,9 @@
 
 GeCo3 is the open-vocabulary successor to [GeCo2](https://github.com/jerpelhan/GECO2). You can count objects by specifying a text prompt, drawing a bounding box around one or more exemplars, or combining the two.
 
-[![GeCo3 demo](media/GeCo3.webp)](media/full-demo.mp4 "Play the full demo")
+
+https://github.com/user-attachments/assets/5c1c2671-617b-4877-9d60-c2c5b07ae811
+
 
 ## What changed in GeCo3?
 
