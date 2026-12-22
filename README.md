@@ -51,6 +51,8 @@ The script prints the count and saves the detections to `result.png`.
 
 GeCo3 is available for [non-commercial research and education only](LICENSE). SAM 3 and its derivatives are subject to the [SAM License](SAM_LICENSE.txt). See [third-party notices](THIRD_PARTY.md) and [image credits](examples/SOURCES.md).
 
+If you're interested in using GeCo3 commercially, we'd be happy to discuss licensing options. Feel free to reach out to [Jer Pelhan](mailto:jer.pelhan@fri.uni-lj.si).
+
 ## Citation
 
 If you use GeCo3 in your research, please cite [GeCo2](https://arxiv.org/abs/2511.08048) and [SAM 3](https://arxiv.org/abs/2511.16719).
